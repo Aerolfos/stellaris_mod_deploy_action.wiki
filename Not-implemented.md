@@ -1,0 +1,27 @@
+# Potential features
+
+A list of potential features I thought of but didn't get around to actually implementing.
+
+## Extra overrides
+
+- Filename for changelogs
+
+- Mod folder name
+
+- Ability to override repo name being the same as mod folder name
+
+- Override for descriptor pattern matching used
+
+  - Considering paradox created and controls the descriptor format this doesn't seem useful.
+
+
+## Steam workshop auto uploading
+
+So *in theory* this is possible by using and setting up [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) somehow. However, having SteamCMD running conflicts with the normal steam app and there's no way you should be handing your main account over to the cloud for use like this. 
+
+But, since it's now actually possible to update mod files as a contributor, it's in theory possible to make a development account, add it as contributor, save the credentials via the Github secret system (which should properly encrypt them) and then it might work out to have that account get logged in to upload files from one of Githubs runners. Problem is you must own the game to use the workshop for it, so you'd have to buy Stellaris for a test account, just to see if it will even work after all the work of implementing the upload system.
+
+## Paradox mods auto uploading
+
+Paradox doesn't supply a user-facing API so this simply can't be done.
+
