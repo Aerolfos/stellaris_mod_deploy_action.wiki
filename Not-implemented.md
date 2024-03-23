@@ -14,6 +14,9 @@ A list of potential features I thought of but didn't get around to actually impl
 
   - Considering paradox created and controls the descriptor format this doesn't seem useful.
 
+- Override for descriptor file name
+  - Well it has to be named descriptor.mod to work in the first place. More of a future maintenance thing.
+
 
 ## Steam workshop auto uploading
 
