@@ -14,10 +14,6 @@ See: https://docs.github.com/en/actions/using-workflows/creating-starter-workflo
 
 - Ability to override repo name being the same as mod folder name
 
-- Override for descriptor pattern matching used
-
-  - Considering paradox created and controls the descriptor format this doesn't seem useful.
-
 - Override for descriptor file name
   - Well it has to be named descriptor.mod to work in the first place. More of a future maintenance thing.
 
