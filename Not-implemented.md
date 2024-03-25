@@ -6,6 +6,14 @@ A list of potential features I thought of but didn't get around to actually impl
 
 See: https://docs.github.com/en/actions/using-workflows/creating-starter-workflows-for-your-organization
 
+## Webhook compat
+
+Set up workflow to be triggerable from a webhook, rather than from inside Github actions panel. In theory it should be possible to trigger an update from say a discord channel command. 
+
+## Webhook output
+
+You can get action runs as is via webhook, but it might be valuable to have a custom message that outputs a release link and/or posts the changelog somewhere, automatically.
+
 ## Extra overrides
 
 - Filename for changelogs
