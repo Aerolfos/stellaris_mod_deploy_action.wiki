@@ -2,6 +2,10 @@
 
 A list of potential features I thought of but didn't get around to actually implementing.
 
+## Starter workflow/workflow template
+
+See: https://docs.github.com/en/actions/using-workflows/creating-starter-workflows-for-your-organization
+
 ## Extra overrides
 
 - Filename for changelogs
