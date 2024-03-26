@@ -36,3 +36,7 @@ But, since it's now actually possible to update mod files as a contributor, it's
 
 Paradox doesn't supply a user-facing API so this simply can't be done.
 
+## Mirroring workshop description and github README
+
+Changing over markdown formatting to the closest equivalent Steam BBcode. Wouldn't be perfect and copying formatting and description exactly may be undesirable. 
+
