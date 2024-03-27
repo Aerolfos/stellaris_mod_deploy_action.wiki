@@ -22,9 +22,6 @@ You can get action runs as is via webhook, but it might be valuable to have a cu
 
 - Ability to override repo name being the same as mod folder name
 
-- Override for descriptor file name
-  - Well it has to be named descriptor.mod to work in the first place. More of a future maintenance thing.
-
 
 ## Steam workshop auto uploading
 
