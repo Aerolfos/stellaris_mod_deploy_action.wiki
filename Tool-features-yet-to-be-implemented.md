@@ -16,7 +16,7 @@ You can get action runs as is via webhook, but it might be valuable to have a cu
 
 ## Extra overrides
 
-- Filename for changelogs
+- Override changelog format to use - probably in file in target mod repo
 
 - Mod folder name
 
