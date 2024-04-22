@@ -18,6 +18,8 @@ You can get action runs as is via webhook, but it might be valuable to have a cu
 
 - Override changelog format to use - probably in file in target mod repo
 
+- Override for both template file and search string to pair with it
+
 - Mod folder name
 
 - Ability to override repo name being the same as mod folder name
