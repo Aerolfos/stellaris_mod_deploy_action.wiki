@@ -8,7 +8,7 @@ Download the `ModName_version.zip`, and unzip this. Depending on your OS and set
 
 A `.mod` file is a plain text file with a custom extension, make sure ["show file extensions" is enabled in Windows](https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01).
 
-![files_you_want](https://github.com/user-attachments/assets/57a0a282-6ae7-4af1-9cb6-74c5b15519e6)
+![files_you_want_illustration](https://github.com/user-attachments/assets/57a0a282-6ae7-4af1-9cb6-74c5b15519e6)
 
 Now navigate to the Stellaris local mods folder - for convenience use a new tab or new window in your file explorer. You find this at:
 
@@ -24,10 +24,10 @@ If applicable, remove any previous installation of the mod (mod folder and .mod 
 
 Now drag and drop the folder and `.mod` file into the Stellaris mod folder.
 
-![drag_and_drop](https://github.com/user-attachments/assets/be7a48ef-bfbc-4783-a660-df04835e2105)
+![drag_and_drop_illustration](https://github.com/user-attachments/assets/be7a48ef-bfbc-4783-a660-df04835e2105)
 
 The mod should now show up in the Paradox Launcher or alternative mod managers and works the same as a workshop subscribed mod from this point on.
 
 Your `[...]/Documents/Paradox Interactive/Stellaris/mod` folder should contain the `ModName` folder and `ModName.mod` file, if the folders are arranged differently things won't work. 
 
-Mods that use [this Mod Deploy Script](https://github.com/Aerolfos/stellaris_mod_deploy_action) should have correct paths when downloaded directly and need no modification, but this may not be the case for other mods. It will guaranteed *not* be the case for mods from the workshop. [See the Paradox Wiki](https://stellaris.paradoxwikis.com/Modding#Mod_management) on how mods and in particular the `.mod` file work in the general case.
+Mods that use the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action) should have correct paths when downloaded directly and need no modification, but this may not be the case for other mods. It will guaranteed *not* be the case for mods from the workshop. [See the Paradox Wiki](https://stellaris.paradoxwikis.com/Modding#Mod_management) on how mods and in particular the `.mod` file work in the general case. See also [this page](https://github.com/Aerolfos/stellaris_mod_deploy_action/wiki/Mod-file-locations).
