@@ -21,6 +21,8 @@ Workshop mods are simply stored in the `workshop/content/` folder grouped in a f
 
 ## Where are local files for mods/where do you go for manual installation?
 
+Mods managed by the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action) these pages belong to have [dedicated installation instructions](https://github.com/Aerolfos/stellaris_mod_deploy_action/wiki/Mod-installation).
+
 On windows, to: `%USERPROFILE%/Documents/Paradox Interactive/Stellaris/mod`
 
 You can copy paste that address directly into explorer:
