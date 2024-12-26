@@ -28,6 +28,12 @@ Now drag and drop the folder and `.mod` file into the Stellaris mod folder.
 
 The mod should now show up in the Paradox Launcher or alternative mod managers and works the same as a workshop subscribed mod from this point on.
 
-Your `[...]/Documents/Paradox Interactive/Stellaris/mod` folder should contain the `ModName` folder and `ModName.mod` file, if the folders are arranged differently things won't work. 
+Your `[...]/Paradox Interactive/Stellaris/mod` folder should contain the `ModName` folder and `ModName.mod` file, if the folders are arranged differently things won't work. 
 
 Mods that use the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action) should have correct paths when downloaded directly and need no modification, but this may not be the case for other mods. It will guaranteed *not* be the case for mods from the workshop. [See the Paradox Wiki](https://stellaris.paradoxwikis.com/Modding#Mod_management) on how mods and in particular the `.mod` file work in the general case. See also [this page](https://github.com/Aerolfos/stellaris_mod_deploy_action/wiki/Mod-file-locations).
+
+### For developers
+
+Note, for a mod with a Github version it is possible to clone the repository through usual Github methods into the `[...]/Paradox Interactive/Stellaris/mod/` folder, create the necessary .mod file or generate it, and keep the mod up to date with Github tools. See [for example this page](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop). Getting updates for a local copy is much easier this way, if you want the absolute latest in dev changes as they happen. These are probably not entirely stable and bugs can be expected.
+
+[Irony Mod Manager](https://bcssov.github.io/IronyModManager/) will autogenerate the necessary `.mod` file based on the mods internal `descriptor` file. Cloning a repo and using Irony Mod Manager is the better way to handle mod development/forking. For playing, just use the stable releases.
