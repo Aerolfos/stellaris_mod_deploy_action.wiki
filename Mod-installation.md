@@ -4,7 +4,7 @@ This guide is for installing mods with a [Github release](https://docs.github.co
 
 ![release_attached_files](https://github.com/user-attachments/assets/505f0023-02e6-4400-ad4e-44eb74d16997)
 
-Download the `ModName_version.zip` by clicking on it, and unzip this. Depending on your OS and settings, it will either make a folder with the same name as the zip, which contains a `ModName` folder and `ModName.mod` file, or yield these two objects directly (into your downloads folder). You want the folder and `.mod` file. 
+Download the `ModName_version.zip` by clicking on it, and unzip the downloaded archive. Depending on your OS and settings, it will either make a folder with the same name as the zip, which contains a `ModName` folder and `ModName.mod` file, or yield these two objects directly (into your downloads folder). You want the folder and `.mod` file. 
 
 A `.mod` file is a plain text file with a custom extension, make sure ["show file extensions" is enabled in Windows](https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01).
 
