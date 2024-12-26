@@ -1,6 +1,6 @@
 See also [the Stellaris Wiki page on installation for local mods](https://stellaris.paradoxwikis.com/Mods#Installation).
 
-This guide is for installing mods with a [Github release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases). A mod release should have the following files attached:
+This guide is for installing mods with a [Github release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases), preferentially ones managed by the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action). If the release had a link here it is probably using this tool. A mod release should have the following files attached:
 
 ![release_attached_files](https://github.com/user-attachments/assets/505f0023-02e6-4400-ad4e-44eb74d16997)
 
