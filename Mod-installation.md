@@ -30,7 +30,7 @@ The mod should now show up in the Paradox Launcher or alternative mod managers a
 
 Your `[...]/Paradox Interactive/Stellaris/mod` folder should contain the `ModName` folder and `ModName.mod` file, if the folders are arranged differently things won't work. 
 
-Mods that use the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action) should have correct paths when downloaded directly and need no modification, but this may not be the case for other mods. It will guaranteed *not* be the case for mods from the workshop. [See the Paradox Wiki](https://stellaris.paradoxwikis.com/Modding#Mod_management) on how mods and in particular the `.mod` file work in the general case. See also [this page](https://github.com/Aerolfos/stellaris_mod_deploy_action/wiki/Mod-file-locations).
+Mods that use the [stellaris_mod_deploy_action](https://github.com/Aerolfos/stellaris_mod_deploy_action) should have correct paths when downloaded directly and need no modification, but this may not be the case for other mods. It will guaranteed *not* be the case for mods from the workshop. [See the Paradox Wiki](https://stellaris.paradoxwikis.com/Modding#Mod_management) on how mods and in particular the `.mod` file work in the general case. See also [this page for where workshop mods end up](https://github.com/Aerolfos/stellaris_mod_deploy_action/wiki/Mod-file-locations).
 
 ### For developers
 
