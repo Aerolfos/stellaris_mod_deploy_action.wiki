@@ -1,3 +1,1 @@
-Welcome to the stellaris_mod_deploy_action wiki!
-
-WIP
+Check the main [`docs/`](https://github.com/Aerolfos/stellaris_mod_deploy_action/tree/main/docs) folder instead.
